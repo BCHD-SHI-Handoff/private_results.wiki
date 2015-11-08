@@ -14,6 +14,8 @@ For getting the code, git really is the best option. The [github desktop tool](h
 
 Check deployment by visiting localhost:3000/admin and logging in as admin@example.com/adminadmin.
 
+Should also create a new admin user and remove the default admin@example.com user.
+
 # Unknowns
 * Mail server integration to get account management working (forgot password / new user email notifications).
 
